@@ -1,0 +1,10 @@
+.brand-logo{display:inline-block;line-height:0}
+.brand-logo img{height:44px;width:auto;display:block}
+.brand-logo .logo-dark{display:none}
+@media (max-width:480px){.brand-logo img{height:38px}}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .brand-logo .logo-light{display:none}
+  :root:not([data-theme="light"]) .brand-logo .logo-dark{display:block}
+}
+:root[data-theme="dark"] .brand-logo .logo-light{display:none}
+:root[data-theme="dark"] .brand-logo .logo-dark{display:block}
