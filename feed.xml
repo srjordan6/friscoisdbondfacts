@@ -6,8 +6,16 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:30:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>What the superintendent is paid: $375,786 a year in cash, plus retirement payments that rise through 2029</title>
+      <link>https://friscoisdbondfacts.com/superintendent-pay</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202611301500</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 -0600</pubDate>
+      <category>superintendent</category>
+      <description>From the contract and pay statements Frisco ISD released under the Public Information Act.</description>
+    </item>
     <item>
       <title>What each trustee promised voters, next to how they voted</title>
       <link>https://friscoisdbondfacts.com/promises</link>
