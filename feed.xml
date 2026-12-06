@@ -6,8 +6,16 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:30:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:45:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Is Frisco ISD financially healthy?</title>
+      <link>https://friscoisdbondfacts.com/financial-health</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612051845</guid>
+      <pubDate>Sat, 05 Dec 2026 18:45:00 -0600</pubDate>
+      <category>finances</category>
+      <description>Frisco ISD against the standard financial ratios: an A state rating, reserves near 37% of the budget, an Aa1 credit rating and lean spending per student, but $54,872 in debt per student.</description>
+    </item>
     <item>
       <title>How full are Frisco ISD schools? Every campus in 3D</title>
       <link>https://friscoisdbondfacts.com/schools</link>
