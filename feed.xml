@@ -6,8 +6,16 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:45:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>How the bond committee voted on every item</title>
+      <link>https://friscoisdbondfacts.com/#committee-vote</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612101600</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 -0600</pubDate>
+      <category>the bond</category>
+      <description>No full cost option reached 80%. Elementary renovations were left out. $97.6 million of the $412.6 million package is devices, buses and equipment. Final vote 75 to 7.</description>
+    </item>
     <item>
       <title>Is Frisco ISD financially healthy?</title>
       <link>https://friscoisdbondfacts.com/financial-health</link>
