@@ -6,8 +6,16 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>The empty seats move up: elementary now, middle next, high school after</title>
+      <link>https://friscoisdbondfacts.com/plan</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612111400</guid>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 -0600</pubDate>
+      <category>the plan</category>
+      <description>The District's forecast shows elementary enrollment down 12%, middle school 18% and high school 11% by 2035-36. A timeline for about 10 elementary consolidations, and where the money goes.</description>
+    </item>
     <item>
       <title>How the bond committee voted on every item</title>
       <link>https://friscoisdbondfacts.com/#committee-vote</link>
