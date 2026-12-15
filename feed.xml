@@ -6,8 +6,24 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:30:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Who the District hired to shape the bond message</title>
+      <link>https://friscoisdbondfacts.com/#paid-to-sell</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612142030</guid>
+      <pubDate>Mon, 14 Dec 2026 20:30:00 -0600</pubDate>
+      <category>the bond</category>
+      <description>Contracts released under public information request 6395 show a $64,000 election consulting agreement with Caelen Communications running through May 2027, and a bond survey agreement with Baselice and Associates.</description>
+    </item>
+    <item>
+      <title>The District asks the Attorney General to withhold its Lone Star Furnishings records</title>
+      <link>https://friscoisdbondfacts.com/#disclosure</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612142000</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 -0600</pubDate>
+      <category>disclosure</category>
+      <description>Two weeks after saying it could likely release the purchase orders without a ruling, the District asked the Attorney General to withhold them entirely. Our comments and the District's brief are posted.</description>
+    </item>
     <item>
       <title>The empty seats move up: elementary now, middle next, high school after</title>
       <link>https://friscoisdbondfacts.com/plan</link>
