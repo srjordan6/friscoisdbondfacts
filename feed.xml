@@ -6,8 +6,15 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:30:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:30:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>The Caelen and Baselice contracts, as the District released them</title>
+      <link>https://friscoisdbondfacts.com/the-ask#paid-to-sell</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612151330</guid>
+      <pubDate>Tue, 15 Dec 2026 13:30:00 -0600</pubDate>
+      <description>The original PDFs of the $64,000 Caelen Communications agreement and the Baselice and Associates voter survey agreement, released under public information request 6395 and shared by the requestor, Sai Krishna, now replace our photos.</description>
+    </item>
     <item>
       <title>Who the District hired to shape the bond message</title>
       <link>https://friscoisdbondfacts.com/the-ask#paid-to-sell</link>
