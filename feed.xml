@@ -6,8 +6,15 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:30:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>An audit finding open since 2022, and what Frisco ISD is asking Austin for</title>
+      <link>https://friscoisdbondfacts.com/track-record#asset-tracking</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612161300</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 -0600</pubDate>
+      <description>At the December 14 Board meeting, the audit committee said it is weighing whether to accept the risk of not tagging capital assets, an audit recommendation open since 2022. The Board also adopted its legislative priorities, with no ask on recapture. November 16 votes are now on the votes page.</description>
+    </item>
     <item>
       <title>The Caelen and Baselice contracts, as the District released them</title>
       <link>https://friscoisdbondfacts.com/the-ask#paid-to-sell</link>
