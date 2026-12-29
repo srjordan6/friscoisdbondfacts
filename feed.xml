@@ -6,8 +6,15 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>What Frisco ISD's A rating measures</title>
+      <link>https://friscoisdbondfacts.com/track-record#ratings</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612291300</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 -0600</pubDate>
+      <description>Frisco ISD's 2026 TEA score is 91, with 70% of it from raw achievement. Weighted on progress and closing the gaps instead, it scores 85, and academic growth is a B.</description>
+    </item>
     <item>
       <title>The District asked the Attorney General to withhold the superintendent's retirement and payroll records</title>
       <link>https://friscoisdbondfacts.com/superintendent-pay#w006414</link>
