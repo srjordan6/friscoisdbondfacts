@@ -6,8 +6,15 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:30:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Lone Star Furnishings asks the Attorney General to withhold parts of its District sales records</title>
+      <link>https://friscoisdbondfacts.com/track-record#lone-star-comments</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612301630</guid>
+      <pubDate>Wed, 30 Dec 2026 16:30:00 -0600</pubDate>
+      <description>Lone Star's lawyers asked the Attorney General to withhold marked portions of the records, citing trade secrets and competitive harm, and conceded that total prices and payments of public funds are public. Our response and their redacted comments are posted.</description>
+    </item>
     <item>
       <title>What Frisco ISD's A rating measures</title>
       <link>https://friscoisdbondfacts.com/track-record#ratings</link>
