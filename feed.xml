@@ -6,8 +6,15 @@
     <atom:link href="https://friscoisdbondfacts.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Updates on the Frisco ISD 2027 bond, District spending, trustee votes and public records, using the District's own numbers.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 -0600</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>One fewer assistant principal at every school: about $6.9 million a year</title>
+      <link>https://friscoisdbondfacts.com/my-plan#assistant-principals</link>
+      <guid isPermaLink="false">https://friscoisdbondfacts.com/feed/202612311400</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 -0600</pubDate>
+      <description>TEA staff data: Frisco ISD has 144.89 assistant principals at an average base pay of $89,100. Reducing by one at each of 77 schools saves about $6.86 million a year in base pay. Since 2021-22, teachers fell 4.4% while administrative staff grew 21.8%.</description>
+    </item>
     <item>
       <title>State review: school spending up 52% while enrollment stayed flat</title>
       <link>https://friscoisdbondfacts.com/taxes-and-debt#state-review</link>
